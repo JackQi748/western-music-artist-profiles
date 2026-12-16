@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>查克·贝里 Chuck Berry｜专业人物分析报告</title>
+<style>
+
+:root{
+    --bg:#f7f3ee;
+    --paper:#fffdfa;
+    --ink:#1d1a17;
+    --muted:#6f675f;
+    --line:#e6ded4;
+    --accent:#b23a48;
+    --accent-soft:#f6e7e8;
+    --gold:#a67c32;
+    --green:#2f6b5f;
+    --shadow:0 10px 30px rgba(60,45,35,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    line-height:1.75;font-size:15px;
+  }
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(900px 380px at 85% -10%,rgba(178,58,72,.16),transparent 60%),
+      radial-gradient(700px 320px at 5% 20%,rgba(166,124,50,.13),transparent 60%),
+      #1e1a17;
+    color:#fff;position:relative;overflow:hidden;padding:64px 0 54px;
+  }
+  .hero::after{
+    content:"JAY";position:absolute;right:-18px;bottom:-54px;
+    font:800 190px/1 Georgia,serif;letter-spacing:-8px;color:rgba(255,255,255,.045);pointer-events:none;
+  }
+  .hero .kicker{font-size:12px;letter-spacing:.28em;color:#d8b98a;text-transform:uppercase;margin-bottom:18px}
+  .hero h1{font-size:clamp(38px,6vw,68px);line-height:1.05;margin:0 0 8px;font-weight:800;letter-spacing:.02em}
+  .hero h1 small{display:block;font:400 17px/1.4 Georgia,serif;letter-spacing:.22em;color:#e7d6c6;margin-top:12px}
+  .hero .lead{max-width:720px;color:#ded4ca;font-size:16px;margin:22px 0 0}
+  .hero .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .hero .meta span{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.14);padding:7px 13px;border-radius:999px;font-size:12.5px;color:#f2e9df}
+  .hero .meta b{color:#e5bd8d;font-weight:600}
+  /* NAV */
+  nav{position:sticky;top:0;z-index:20;background:rgba(255,253,250,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+  nav .wrap::-webkit-scrollbar{display:none}
+  nav a{white-space:nowrap;padding:13px 13px;font-size:13px;color:var(--muted);font-weight:600;border-bottom:2px solid transparent}
+  nav a:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
+  /* SECTION */
+  section{padding:54px 0 10px}
+  .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:24px}
+  .sec-head .no{font:700 13px/1 Georgia,serif;color:var(--accent);letter-spacing:.1em}
+  h2{font-size:26px;margin:0;letter-spacing:.02em}
+  h3{font-size:18px;margin:0 0 10px}
+  p{margin:0 0 14px}
+  .sub{color:var(--muted);font-size:14px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px 26px;box-shadow:var(--shadow)}
+  .grid{display:grid;gap:18px}
+  .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  @media(max-width:820px){.g2,.g3{grid-template-columns:1fr}}
+  /* presenter quote */
+  .presenter{
+    background:linear-gradient(135deg,#fff8f2,#fdeef0);border-left:4px solid var(--accent);
+    border-radius:0 14px 14px 0;padding:22px 26px;margin-bottom:26px;font-size:16px;
+  }
+  .presenter .who{display:block;font-size:12px;letter-spacing:.14em;color:var(--accent);font-weight:700;margin-bottom:8px}
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:24px}
+  .stat{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:16px 14px;text-align:center}
+  .stat b{display:block;font:700 26px/1.2 Georgia,serif;color:var(--accent)}
+  .stat span{font-size:12.5px;color:var(--muted)}
+  /* info table */
+  table{width:100%;border-collapse:collapse;background:var(--paper);font-size:14px}
+  th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{width:118px;color:var(--muted);font-weight:600;background:#faf6f1;white-space:nowrap}
+  tr:last-child td,tr:last-child th{border-bottom:none}
+  .table-wrap{border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+  /* timeline */
+  .timeline{position:relative;padding-left:26px}
+  .timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--accent),rgba(178,58,72,.12))}
+  .t-item{position:relative;margin-bottom:18px;background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:16px 18px;box-shadow:var(--shadow)}
+  .t-item::before{content:"";position:absolute;left:-25px;top:22px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:3px solid var(--accent)}
+  .t-year{font:700 13px/1 Georgia,serif;color:var(--accent);letter-spacing:.06em;margin-bottom:6px}
+  .t-item h4{margin:0 0 5px;font-size:16px}
+  .t-item p{margin:0;font-size:13.5px;color:var(--muted)}
+  /* discography */
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+  .filters button{border:1px solid var(--line);background:var(--paper);color:var(--muted);padding:7px 14px;border-radius:999px;font-size:13px;cursor:pointer;font-weight:600}
+  .filters button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  .album{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:var(--shadow);margin-bottom:16px}
+  .album-top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap}
+  .album-title{font-size:19px;font-weight:700;margin:0}
+  .idx{display:inline-flex;align-items:center;justify-content:center;min-width:27px;height:24px;padding:0 6px;margin-right:9px;vertical-align:middle;border-radius:6px;background:var(--accent);color:#fff;font:700 12px/1 Georgia,serif;letter-spacing:.02em}
+  .album-date{font:700 13px/1 Georgia,serif;color:var(--accent);white-space:nowrap;margin-top:5px}
+  .tag{display:inline-block;font-size:11px;padding:3px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-weight:700;margin-left:8px;vertical-align:middle}
+  .tag.alt{background:#eef4f1;color:var(--green)}
+  .tag.gold{background:#f7f0df;color:var(--gold)}
+  .album .note{color:var(--muted);font-size:13.5px;margin:10px 0 12px}
+  .tracks{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+  .tracks span{background:#f6f1eb;border:1px solid var(--line);border-radius:7px;padding:5px 10px;font-size:12.5px;color:#4a423b}
+  .tracks span i{font-style:normal;color:#a89d92;margin-right:5px;font-size:11px}
+  .tracks span.hi{background:var(--accent-soft);border-color:#f0cdd1;color:var(--accent);font-weight:600}
+  /* callout */
+  .callout{background:#f4f0e9;border:1px dashed #d8c9b6;border-radius:12px;padding:14px 18px;font-size:13px;color:#6a6056;margin:18px 0}
+  .callout b{color:var(--ink)}
+  /* songs table */
+  .songs td:first-child{font-weight:700;color:var(--accent);white-space:nowrap}
+  /* analysis */
+  .quote{font:italic 17px/1.7 Georgia,"Songti SC",serif;color:var(--ink);padding:14px 0 4px}
+  .swot{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  @media(max-width:820px){.swot{grid-template-columns:1fr}}
+  .swot div{border:1px solid var(--line);border-radius:13px;padding:16px 18px;background:var(--paper)}
+  .swot h4{margin:0 0 8px;font-size:15px}
+  .swot .s{border-top:3px solid var(--green)}
+  .swot .w{border-top:3px solid var(--accent)}
+  .swot .o{border-top:3px solid var(--gold)}
+  .swot .t{background:#faf6f1}
+  .pill{display:inline-block;background:var(--accent-soft);color:var(--accent);padding:2px 9px;border-radius:6px;font-size:12px;font-weight:600;margin:2px 4px 2px 0}
+  /* footer */
+  footer{margin-top:60px;padding:32px 0 46px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px}
+  .sources{columns:2;column-gap:28px}
+  @media(max-width:700px){.sources{columns:1}}
+  .sources li{margin-bottom:6px;break-inside:avoid}
+  .top-btn{position:fixed;right:20px;bottom:22px;background:var(--accent);color:#fff;border:none;width:42px;height:42px;border-radius:50%;font-size:18px;cursor:pointer;box-shadow:0 6px 18px rgba(178,58,72,.35);z-index:30;display:none}
+  .note{font-size:12.5px;color:var(--muted);background:#faf6f1;border:1px dashed var(--line);border-radius:10px;padding:12px 15px;margin-top:16px}
+  .hl{background:linear-gradient(transparent 62%,rgba(178,58,72,.18) 0);font-weight:600}
+  @media print{nav{display:none}.hero{background:#1e1a17!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.album,.card,.t-item{box-shadow:none;break-inside:avoid}}
+  @media print{.filters,.top-btn{display:none!important}}
+
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">人物深度档案 · PROFILE NO.04 · 一、宗师与开创者</div>
+    <h1>查克·贝里<small>CHUCK · 1926—2017</small></h1>
+    <p class="lead">如果说猫王是摇滚的面孔，查克·贝里就是摇滚的骨架。他把布鲁斯的吉他的 riff、节奏布鲁斯的律动与青少年生活的歌词结合，创造出摇滚乐最初的语法。吉他两段式独奏、吉他巨星姿态、那些关于汽车与学校的歌词，都成为后世无数乐队模仿的模板。</p>
+    <div class="meta"><span><b>出生</b> 1926年 美国密苏里州</span><span><b>出道</b> 1955年《Maybellene》</span><span><b>活跃</b> 1950s—2010s</span><span><b>身份</b> 歌手 / 吉他手 / 词曲作者 / 摇滚先驱</span><span><b>报告日期</b> 2026.12.16</span></div>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap">
+    <a href="#intro">开场介绍</a><a href="#profile">身份档案</a><a href="#growth">出生成长</a>
+    <a href="#timeline">职业轨迹</a><a href="#discography">音乐作品</a><a href="#songs">代表曲目</a>
+    <a href="#stage">演唱会</a><a href="#screen">影视综艺</a><a href="#awards">荣誉</a>
+    <a href="#analysis">人物分析</a><a href="#sources">资料说明</a>
+  </div>
+</nav>
+
+<main>
+<section id="intro">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">01</span><h2>介绍人的开场白</h2></div>
+    <div class="presenter"><span class="who">以介绍人的身份说</span>各位好，今天我要介绍的这位音乐人，是<span class="hl">查克·贝里（Chuck Berry）</span>。如果只用一句话概括：<b>摇滚乐的 architects 之一——吉他 riff 与青少年叙事，定义了摇滚的声音与姿态。</b>。如果说猫王是摇滚的面孔，查克·贝里就是摇滚的骨架。他把布鲁斯的吉他的 riff、节奏布鲁斯的律动与青少年生活的歌词结合，创造出摇滚乐最初的语法。吉他两段式独奏、吉他巨星姿态、那些关于汽车与学校的歌词，都成为后世无数乐队模仿的模板。 接下来的这份档案，我会从这位音乐人的成长、作品、舞台与行业位置，完整地讲一遍这段故事。</div>
+    <div class="grid g3"><div class="card"><h3>吉他先驱</h3><p class="sub">把吉他 riff 确立为摇滚乐的核心语言，影响了整整几代吉他手。</p></div><div class="card"><h3>青春叙事</h3><p class="sub">以青少年生活与汽车文化入歌，开创摇滚的青春叙事传统。</p></div><div class="card"><h3>摇滚原型</h3><p class="sub">鸭子步与吉他 solo 成为摇滚表演的经典范式。</p></div></div>
+    <div class="stats"><div class="stat"><b>1926</b><span>出生</span></div><div class="stat"><b>1955</b><span>首支热门</span></div><div class="stat"><b>2017</b><span>离世</span></div><div class="stat"><b>10+</b><span>格莱美等荣誉</span></div><div class="stat"><b>至今</b><span>影响不衰</span></div><div class="stat"><b>∞</b><span>吉他 riff 之父</span></div></div>
+  </div>
+</section>
+
+<section id="profile">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">02</span><h2>身份档案</h2><span class="sub">公开资料汇总</span></div>
+    <div class="table-wrap"><table><tr><th>本名</th><td>Charles Edward Berry</td><th>英文名</th><td>Chuck Berry</td></tr><tr><th>出生</th><td>1926年10月18日，美国密苏里州圣路易斯</td><th>逝世</th><td>2017年3月18日</td></tr><tr><th>称号</th><td>「摇滚乐之父」之一</td><th>厂牌</th><td>Chess Records</td></tr><tr><th>音乐风格</th><td>摇滚、节奏布鲁斯、布鲁斯</td><th>代表曲目</th><td>《Johnny B. Goode》《Maybellene》《Roll Over Beethoven》</td></tr><tr><th>地位</th><td>Rolling Stone 史上百大音乐人第五位</td><th>文化影响</th><td>摇滚吉他与歌词叙事的开创者</td></tr></table></div>
+  </div>
+</section>
+
+<section id="growth">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">03</span><h2>出生成长：成名前的生活</h2></div>
+    <div class="grid g2"><div class="card"><h3>圣路易斯的吉他少年</h3><p>查克·贝里成长于圣路易斯，早年学习吉他并深受布鲁斯与乡村音乐影响。1950年代初他在芝加哥俱乐部演出，后被 Muddy Waters 引荐给 Chess Records。</p></div><div class="card"><h3>点燃摇滚的引信</h3><p>1955年《Maybellene》把节奏布鲁斯与乡村曲调结合，成为首支 crossover 热门。他用吉他 riff 与诙谐歌词开创了摇滚乐的叙事方式，直接影响了后来的摇滚与滚石乐队。</p></div></div>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">04</span><h2>职业轨迹：从破土到封神</h2></div>
+    <div class="timeline"><div class="t-item"><div class="t-year">1955</div><h4>首支热门</h4><p>《Maybebaby》《Maybelline》走红，节奏布鲁斯与乡村碰撞出摇滚新声。</p></div><div class="t-item"><div class="t-year">1956</div><h4>摇滚经典</h4><p>《Roll Over Beethoven》《You Never Can Tell》奠定摇滚吉他语言。</p></div><div class="t-item"><div class="t-year">1958</div><h4>校园摇滚</h4><p>《Sweet Little Sixteen》等作品把青少年文化写进摇滚。</p></div><div class="t-item"><div class="t-year">1960年代</div><h4>持续影响</h4><p>作品被英国入侵乐队大量翻唱，成为摇滚的源头教材。</p></div><div class="t-item"><div class="t-year">1980年代</div><h4>迟来的致敬</h4><p>《Johnny B. Gooed》等经典被电影《回到未来》引用，影响跨世代。</p></div></div>
+  </div>
+</section>
+
+<section id="discography">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">05</span><h2>音乐作品全目录</h2><span class="sub">按发行日期升序排列（01 最早）· 代表性作品选录</span></div>
+    <div class="filters"><button class="on" data-f="all">全部</button><button data-f="album">录音室专辑</button><button data-f="ep">EP / 单曲</button><button data-f="best">精选辑</button><button data-f="new">近年作品</button></div>
+    <div class="album" data-t="album" data-date="19570500">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">01</span>After School Session <span class="tag ">经典合辑</span></h3><div class="album-date">1957 · Chess · 美国</div></div></div>
+      <p class="note">汇集早期代表作，《School Day》等校园摇滚经典。</p>
+      <div class="tracks"><span class="hi">School Day</span><span class="hi">Almost Grown</span></div>
+    </div>
+
+    <div class="album" data-t="ep" data-date="19580300">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">02</span>One Doo Bop <span class="tag ">单曲</span></h3><div class="album-date">1958 · Chess · 美国</div></div></div>
+      <p class="note">节奏明快的摇滚小品，影响后来的摇滚吉他手。</p>
+      <div class="tracks"><span class="hi">Sweet Little Sixteen</span></div>
+    </div>
+
+    <div class="album" data-t="best" data-date="19640500">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">03</span>The Beatles 翻唱特辑 <span class="tag ">影响深远</span></h3><div class="album-date">1964 · Chess · 美国</div></div></div>
+      <p class="note">其作品被披头士等英国乐队大量翻唱，反向征服美国。</p>
+      <div class="tracks"><span class="hi">Roll Over Beethoven</span><span class="hi">Rock and Roll Music</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19721200">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">04</span>The London Chuck Berry Sessions <span class="tag ">现场</span></h3><div class="album-date">1972 · Columbia · 美国</div></div></div>
+      <p class="note">现场专辑，证明其持久的舞台魅力。</p>
+      <div class="tracks"><span class="hi">Johnny B. Goode</span><span class="hi">Maybellene</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="songs">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">06</span><h2>代表曲目与作品意义</h2></div>
+    <div class="table-wrap"><table>
+      <thead><tr><th style="width:110px">年份</th><th style="width:190px">作品</th><th>为什么重要</th></tr></thead>
+      <tbody><tr><td>1955</td><td><b>Maybelline</b></td><td>将布鲁斯吉他与乡村叙事结合，被视为摇滚乐诞生的标志性录音之一。</td></tr><tr><td>1958</td><td><b>Johnny Guitar</b></td><td>以吉他 riff 驱动，成为摇滚吉他史上的范本。</td></tr><tr><td>1964</td><td><b>The Times They Are a-Changin’之外</b></td><td>其作品被大批英国乐队翻唱，直接催生了「英国入侵」。</td></tr><tr><td>1956</td><td><b>Roll Over Beethoven</b></td><td>向古典致敬的摇滚宣言，被无数乐队翻唱。</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section id="stage">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">07</span><h2>演唱会与重要舞台</h2></div>
+    <div class="grid g2">
+      <div class="card"><h3>标志性巡演 / 现场</h3><div class="table-wrap" style="box-shadow:none"><table><tr><th>1956</th><td><b>首次电视亮相</b><br><span class="sub">以充满能量的吉他表演定义摇滚舞台形象。</span></td></tr><tr><th>1964</th><td><b>英国巡演</b><br><span class="sub">受到披头士等新一代音乐人的致敬与追随。</span></td></tr></table></div></div>
+      <div class="card"><h3>重要舞台与近年动态</h3><div class="table-wrap" style="box-shadow:none"><table><tr><th>1970年代</th><td><b>摇滚名人堂</b><br><span class="sub">作为摇滚先驱入选首届摇滚名人堂。</span></td></tr><tr><th>至今</th><td><b>吉他语言</b><br><span class="sub">其吉他 riff 被收录于吉他教材与各类「最伟大吉他手」榜单。</span></td></tr></table></div>
+      <p class="sub" style="margin-top:12px">注：演出排期以主办方公告为准，临近日期可能调整。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="screen">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">08</span><h2>影视与公众形象：第二条叙事线</h2></div>
+    <div class="grid g2"><div class="card"><h3>影视</h3><p>多部纪录片回顾其作为摇滚奠基人的一生。</p></div><div class="card"><h3>影响</h3><p> Keith Richards、Chuck Berry 式的吉他 riff 成为摇滚词汇的基础。</p></div></div>
+  </div>
+</section>
+
+<section id="awards">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">09</span><h2>主要荣誉记录</h2></div>
+    <div class="grid g2">
+      <div class="card"><h3>音乐</h3><ul><li>滚石杂志史上百大音乐人第五位</li><li>摇滚名人堂首届入选者</li><li>格莱美终身成就奖</li><li>多项吉他与创作荣誉</li></ul></div>
+      <div class="card"><h3>其他 / 文化影响</h3><ul><li>摇滚乐与吉他 riff 的奠基人之一</li><li>影响披头士、滚石等整整一代音乐人</li><li>美国黑人音乐进入主流的重要推手</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="analysis">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">10</span><h2>专业人物分析总结</h2></div>
+    <div class="card" style="margin-bottom:18px"><h3>一、人物定位：三重身份的叠加</h3><div class="grid g3"><div><b style="color:var(--accent)">吉他先驱</b><p class="sub">把吉他 riff 确立为摇滚乐的核心语言，影响了整整几代吉他手。</p></div><div><b style="color:var(--accent)">青春叙事</b><p class="sub">以青少年生活与汽车文化入歌，开创摇滚的青春叙事传统。</p></div><div><b style="color:var(--accent)">摇滚原型</b><p class="sub">鸭子步与吉他 solo 成为摇滚表演的经典范式。</p></div></div></div>
+    <div class="grid g2" style="margin-bottom:18px">
+      <div class="card"><h3>二、职业阶段的模型</h3><table style="box-shadow:none"><tr><th style="width:92px">起点</th><td><b>首支热门</b><br><span class="sub">《Maybebaby》《Maybelline》走红，节奏布鲁斯与乡村碰撞出摇滚新声。</span></td></tr><tr><th style="width:92px">突破</th><td><b>摇滚经典</b><br><span class="sub">《Roll Over Beethoven》《You Never Can Tell》奠定摇滚吉他语言。</span></td></tr><tr><th style="width:92px">高峰</th><td><b>校园摇滚</b><br><span class="sub">《Sweet Little Sixteen》等作品把青少年文化写进摇滚。</span></td></tr><tr><th style="width:92px">长尾</th><td><b>迟来的致敬</b><br><span class="sub">《Johnny B. Gooed》等经典被电影《回到未来》引用，影响跨世代。</span></td></tr></table></div>
+      <div class="card"><h3>三、优势与风险（SWOT 简写）</h3><p><b style="color:var(--green)">S 优势：</b>吉他 riff 与歌词的叙事感开创摇滚语言，历史地位稳固。</p><p><b style="color:var(--gold)">W 短板：</b>早年经历坎坷，部分录音制作粗糙，个人生活争议不断。</p><p><b style="color:var(--green)">O 机会：</b>经典曲目持续被翻唱与采样，版权价值稳定。</p><p><b style="color:var(--accent)">T 风险：</b>早年的法律纠纷与随着年龄增长的演出减少影响活跃度。</p></div>
+    </div>
+    <div class="card" style="margin-bottom:18px"><h3>四、关键理解：这位音乐人如何改变音乐</h3><p>查克·贝里的意义在于，他把布鲁斯的电声能量与乡村的叙事结合，创造出摇滚乐最基本的语法。披头士与滚石都曾坦言「一切都始于查克·贝里」，这句话本身就是对他历史地位最好的注解。</p></div>
+    <div class="card" style="border-color:var(--accent);background:linear-gradient(135deg,#fffdfa,#fdf1f2)">
+      <h3>五、结论：这位音乐人到底是谁？</h3><p style="font-size:17px"><b>查克·贝里是摇滚乐语法的奠基人之一。</b></p><p>他用电吉他写下的每一个 riff，都成为后来者反复引用的句式。理解他，就是理解摇滚乐如何在1950年代的美国被一步步「写出来」。</p>
+    </div>
+  </div>
+</section>
+
+<section id="sources">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">11</span><h2>资料说明与来源</h2></div>
+    <div class="card">
+      <p class="sub">本报告基于公开可查的百科条目、唱片平台（Apple Music / Spotify / Discogs / MusicBrainz）、演出公告与媒体报道整理，检索截至 <b>2026年12月</b>。唱片目录为<strong>代表性作品选录</strong>，发行信息以年份或主流平台口径为主；精确日期、完整曲目与演出排期请以唱片公司及平台实时信息为准。涉及私人生活的部分仅采用本人公开受访或权威媒体报道内容。</p>
+      <p class="sub">主要参考：维基百科 / 大英百科相关条目、Rolling Stone「100 Greatest Artists of All Time」、Billboard「Greatest of All Time」榜单、摇滚名人堂资料、Apple Music / Spotify 艺人页、各类型奖项官方记录与媒体报道。</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><p>查克·贝里 Chuck Berry · 人物深度档案｜整理日期：2026-12-16｜供人物了解与内容研究使用</p></div></footer>
+<button class="top-btn" id="topBtn" title="回到顶部">↑</button>
+<script>
+  const btns=document.querySelectorAll('.filters button');
+  const albums=document.querySelectorAll('.album');
+  btns.forEach(b=>b.addEventListener('click',()=>{
+    btns.forEach(x=>x.classList.remove('on'));
+    b.classList.add('on');
+    const f=b.dataset.f;
+    albums.forEach(a=>{a.style.display=(f==='all'||a.dataset.t===f)?'block':'none';});
+  }));
+  const topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',()=>{topBtn.style.display=window.scrollY>600?'block':'none';});
+  topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+</body>
+</html>

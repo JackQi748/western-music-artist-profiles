@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>鲍勃·迪伦 Bob Dylan｜专业人物分析报告</title>
+<style>
+
+:root{
+    --bg:#f7f3ee;
+    --paper:#fffdfa;
+    --ink:#1d1a17;
+    --muted:#6f675f;
+    --line:#e6ded4;
+    --accent:#b23a48;
+    --accent-soft:#f6e7e8;
+    --gold:#a67c32;
+    --green:#2f6b5f;
+    --shadow:0 10px 30px rgba(60,45,35,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    line-height:1.75;font-size:15px;
+  }
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(900px 380px at 85% -10%,rgba(178,58,72,.16),transparent 60%),
+      radial-gradient(700px 320px at 5% 20%,rgba(166,124,50,.13),transparent 60%),
+      #1e1a17;
+    color:#fff;position:relative;overflow:hidden;padding:64px 0 54px;
+  }
+  .hero::after{
+    content:"JAY";position:absolute;right:-18px;bottom:-54px;
+    font:800 190px/1 Georgia,serif;letter-spacing:-8px;color:rgba(255,255,255,.045);pointer-events:none;
+  }
+  .hero .kicker{font-size:12px;letter-spacing:.28em;color:#d8b98a;text-transform:uppercase;margin-bottom:18px}
+  .hero h1{font-size:clamp(38px,6vw,68px);line-height:1.05;margin:0 0 8px;font-weight:800;letter-spacing:.02em}
+  .hero h1 small{display:block;font:400 17px/1.4 Georgia,serif;letter-spacing:.22em;color:#e7d6c6;margin-top:12px}
+  .hero .lead{max-width:720px;color:#ded4ca;font-size:16px;margin:22px 0 0}
+  .hero .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .hero .meta span{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.14);padding:7px 13px;border-radius:999px;font-size:12.5px;color:#f2e9df}
+  .hero .meta b{color:#e5bd8d;font-weight:600}
+  /* NAV */
+  nav{position:sticky;top:0;z-index:20;background:rgba(255,253,250,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+  nav .wrap::-webkit-scrollbar{display:none}
+  nav a{white-space:nowrap;padding:13px 13px;font-size:13px;color:var(--muted);font-weight:600;border-bottom:2px solid transparent}
+  nav a:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
+  /* SECTION */
+  section{padding:54px 0 10px}
+  .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:24px}
+  .sec-head .no{font:700 13px/1 Georgia,serif;color:var(--accent);letter-spacing:.1em}
+  h2{font-size:26px;margin:0;letter-spacing:.02em}
+  h3{font-size:18px;margin:0 0 10px}
+  p{margin:0 0 14px}
+  .sub{color:var(--muted);font-size:14px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px 26px;box-shadow:var(--shadow)}
+  .grid{display:grid;gap:18px}
+  .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  @media(max-width:820px){.g2,.g3{grid-template-columns:1fr}}
+  /* presenter quote */
+  .presenter{
+    background:linear-gradient(135deg,#fff8f2,#fdeef0);border-left:4px solid var(--accent);
+    border-radius:0 14px 14px 0;padding:22px 26px;margin-bottom:26px;font-size:16px;
+  }
+  .presenter .who{display:block;font-size:12px;letter-spacing:.14em;color:var(--accent);font-weight:700;margin-bottom:8px}
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:24px}
+  .stat{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:16px 14px;text-align:center}
+  .stat b{display:block;font:700 26px/1.2 Georgia,serif;color:var(--accent)}
+  .stat span{font-size:12.5px;color:var(--muted)}
+  /* info table */
+  table{width:100%;border-collapse:collapse;background:var(--paper);font-size:14px}
+  th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{width:118px;color:var(--muted);font-weight:600;background:#faf6f1;white-space:nowrap}
+  tr:last-child td,tr:last-child th{border-bottom:none}
+  .table-wrap{border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+  /* timeline */
+  .timeline{position:relative;padding-left:26px}
+  .timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--accent),rgba(178,58,72,.12))}
+  .t-item{position:relative;margin-bottom:18px;background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:16px 18px;box-shadow:var(--shadow)}
+  .t-item::before{content:"";position:absolute;left:-25px;top:22px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:3px solid var(--accent)}
+  .t-year{font:700 13px/1 Georgia,serif;color:var(--accent);letter-spacing:.06em;margin-bottom:6px}
+  .t-item h4{margin:0 0 5px;font-size:16px}
+  .t-item p{margin:0;font-size:13.5px;color:var(--muted)}
+  /* discography */
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+  .filters button{border:1px solid var(--line);background:var(--paper);color:var(--muted);padding:7px 14px;border-radius:999px;font-size:13px;cursor:pointer;font-weight:600}
+  .filters button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  .album{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:var(--shadow);margin-bottom:16px}
+  .album-top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap}
+  .album-title{font-size:19px;font-weight:700;margin:0}
+  .idx{display:inline-flex;align-items:center;justify-content:center;min-width:27px;height:24px;padding:0 6px;margin-right:9px;vertical-align:middle;border-radius:6px;background:var(--accent);color:#fff;font:700 12px/1 Georgia,serif;letter-spacing:.02em}
+  .album-date{font:700 13px/1 Georgia,serif;color:var(--accent);white-space:nowrap;margin-top:5px}
+  .tag{display:inline-block;font-size:11px;padding:3px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-weight:700;margin-left:8px;vertical-align:middle}
+  .tag.alt{background:#eef4f1;color:var(--green)}
+  .tag.gold{background:#f7f0df;color:var(--gold)}
+  .album .note{color:var(--muted);font-size:13.5px;margin:10px 0 12px}
+  .tracks{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+  .tracks span{background:#f6f1eb;border:1px solid var(--line);border-radius:7px;padding:5px 10px;font-size:12.5px;color:#4a423b}
+  .tracks span i{font-style:normal;color:#a89d92;margin-right:5px;font-size:11px}
+  .tracks span.hi{background:var(--accent-soft);border-color:#f0cdd1;color:var(--accent);font-weight:600}
+  /* callout */
+  .callout{background:#f4f0e9;border:1px dashed #d8c9b6;border-radius:12px;padding:14px 18px;font-size:13px;color:#6a6056;margin:18px 0}
+  .callout b{color:var(--ink)}
+  /* songs table */
+  .songs td:first-child{font-weight:700;color:var(--accent);white-space:nowrap}
+  /* analysis */
+  .quote{font:italic 17px/1.7 Georgia,"Songti SC",serif;color:var(--ink);padding:14px 0 4px}
+  .swot{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+  @media(max-width:820px){.swot{grid-template-columns:1fr}}
+  .swot div{border:1px solid var(--line);border-radius:13px;padding:16px 18px;background:var(--paper)}
+  .swot h4{margin:0 0 8px;font-size:15px}
+  .swot .s{border-top:3px solid var(--green)}
+  .swot .w{border-top:3px solid var(--accent)}
+  .swot .o{border-top:3px solid var(--gold)}
+  .swot .t{background:#faf6f1}
+  .pill{display:inline-block;background:var(--accent-soft);color:var(--accent);padding:2px 9px;border-radius:6px;font-size:12px;font-weight:600;margin:2px 4px 2px 0}
+  /* footer */
+  footer{margin-top:60px;padding:32px 0 46px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px}
+  .sources{columns:2;column-gap:28px}
+  @media(max-width:700px){.sources{columns:1}}
+  .sources li{margin-bottom:6px;break-inside:avoid}
+  .top-btn{position:fixed;right:20px;bottom:22px;background:var(--accent);color:#fff;border:none;width:42px;height:42px;border-radius:50%;font-size:18px;cursor:pointer;box-shadow:0 6px 18px rgba(178,58,72,.35);z-index:30;display:none}
+  .note{font-size:12.5px;color:var(--muted);background:#faf6f1;border:1px dashed var(--line);border-radius:10px;padding:12px 15px;margin-top:16px}
+  .hl{background:linear-gradient(transparent 62%,rgba(178,58,72,.18) 0);font-weight:600}
+  @media print{nav{display:none}.hero{background:#1e1a17!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.album,.card,.t-item{box-shadow:none;break-inside:avoid}}
+  @media print{.filters,.top-btn{display:none!important}}
+
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="kicker">人物深度档案 · PROFILE NO.03 · 一、宗师与开创者</div>
+    <h1>鲍勃·迪伦<small>BOB · 1941—</small></h1>
+    <p class="lead">如果流行音乐也有一位「莎士比亚」，那一定是鲍勃·迪伦。他把布鲁斯、民谣与超现实主义诗歌揉进歌里，让歌词第一次拥有文学的分量。从《Blowin’ in the Wind》到《Like a Rolling Stone》，他的歌是一代人的问句，也是一个时代不肯沉默的良心。2016年，他成为首位获诺贝尔文学奖的音乐人。</p>
+    <div class="meta"><span><b>出生</b> 1941年 美国明尼苏达州</span><span><b>出道</b> 1962年《Bob Dylan》</span><span><b>活跃</b> 1961—至今</span><span><b>身份</b> 歌手 / 词曲作者 / 诗人 / 诺贝尔文学奖得主</span><span><b>报告日期</b> 2026.12.16</span></div>
+  </div>
+</header>
+
+<nav>
+  <div class="wrap">
+    <a href="#intro">开场介绍</a><a href="#profile">身份档案</a><a href="#growth">出生成长</a>
+    <a href="#timeline">职业轨迹</a><a href="#discography">音乐作品</a><a href="#songs">代表曲目</a>
+    <a href="#stage">演唱会</a><a href="#screen">影视综艺</a><a href="#awards">荣誉</a>
+    <a href="#analysis">人物分析</a><a href="#sources">资料说明</a>
+  </div>
+</nav>
+
+<main>
+<section id="intro">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">01</span><h2>介绍人的开场白</h2></div>
+    <div class="presenter"><span class="who">以介绍人的身份说</span>各位好，今天我要介绍的这位音乐人，是<span class="hl">鲍勃·迪伦（Bob Dylan）</span>。如果只用一句话概括：<b>把民谣变成诗，把抗议写进旋律——首位获得诺贝尔文学奖的音乐人。</b>。如果流行音乐也有一位「莎士比亚」，那一定是鲍勃·迪伦。他把布鲁斯、民谣与超现实主义诗歌揉进歌里，让歌词第一次拥有文学的分量。从《Blowin’ in the Wind》到《Like a Rolling Stone》，他的歌是一代人的问句，也是一个时代不肯沉默的良心。2016年，他成为首位获诺贝尔文学奖的音乐人。 接下来的这份档案，我会从这位音乐人的成长、作品、舞台与行业位置，完整地讲一遍这段故事。</div>
+    <div class="grid g3"><div class="card"><h3>歌词诗人</h3><p class="sub">把超现实主义与民谣叙事带进流行歌曲，重写了歌词的可能性。</p></div><div class="card"><h3>时代之声</h3><p class="sub">《Blowin’ in the Wind》等抗议歌曲成为民权运动的 soundtrack。</p></div><div class="card"><h3>不朽常量</h3><p class="sub">六十余年不断重塑自我，从民谣到摇滚到电子，从未停止探索。</p></div></div>
+    <div class="stats"><div class="stat"><b>1941</b><span>出生</span></div><div class="stat"><b>1962</b><span>首张专辑</span></div><div class="stat"><b>2016</b><span>诺贝尔文学奖</span></div><div class="stat"><b>至今</b><span>持续创作</span></div><div class="stat"><b>∞</b><span>文化影响</span></div></div>
+  </div>
+</section>
+
+<section id="profile">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">02</span><h2>身份档案</h2><span class="sub">公开资料汇总</span></div>
+    <div class="table-wrap"><table><tr><th>本名</th><td>Robert Allen Zimmerman</td><th>英文名</th><td>Bob Dylan</td></tr><tr><th>出生</th><td>1941年5月24日，美国明尼苏达州杜卢斯</td><th>诺贝尔奖</th><td>2016年诺贝尔文学奖</td></tr><tr><th>称号</th><td>「民谣教父」、首位获诺奖的音乐人</td><th>厂牌</th><td>Columbia Records</td></tr><tr><th>音乐风格</th><td>民谣、摇滚、布鲁斯、乡村、福音</td><th>代表曲目</th><td>《Blowin’ in the Wind》《Like a Rolling Stone》《The Times They Are a-Changin’》</td></tr><tr><th>影视</th><td>《蒙面与匿名》等实验电影，自传《编年史》畅销</td><th>文化地位</th><td>Rolling Stone 史上百大音乐人第二位</td></tr></table></div>
+  </div>
+</section>
+
+<section id="growth">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">03</span><h2>出生成长：成名前的生活</h2></div>
+    <div class="grid g2"><div class="card"><h3>明尼苏达的民谣少年</h3><p>迪伦生于犹太家庭，早年自学钢琴与吉他，沉迷于布鲁斯与民谣唱片。1961年他前往纽约格林威治村，在咖啡馆演唱，很快以独特的嗓音与原创歌词引起关注。</p></div><div class="card"><h3>从抗议歌手到文化偶像</h3><p>1963年《The Freewheelin’ Bob Dylan》中的《Blowin’ in the Wind》成为民权运动圣歌。1965年他「插电」转向摇滚，引发争议却打开了民谣摇滚的大门。此后数十年，他不断变换风格与形象，始终站在文化变革的中心。</p></div></div>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">04</span><h2>职业轨迹：从破土到封神</h2></div>
+    <div class="timeline"><div class="t-item"><div class="t-year">1961</div><h4>格林威治村崛起</h4><p>在纽约咖啡馆演出，以原创歌词与沧桑嗓音崭露头角。</p></div><div class="t-item"><div class="t-year">1963</div><h4>抗议之声</h4><p>《Blowin’ in the Wind》成为民权与反战运动的标志歌曲。</p></div><div class="t-item"><div class="t-year">1965</div><h4>插电革命</h4><p>《Like a Rolling Stone》把民谣带入摇滚时代，引爆关于「背叛民谣」的争论。</p></div><div class="t-item"><div class="t-year">1970年代</div><h4>多元探索</h4><p>从乡村摇滚到福音，专辑风格多变，1973年《Blood on the Tracks》被视为巅峰。</p></div><div class="t-item"><div class="t-year">2016</div><h4>诺贝尔文学奖</h4><p>因「在伟大的美国歌曲传统中创造新的诗意表达」获奖，历史性时刻。</p></div></div>
+  </div>
+</section>
+
+<section id="discography">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">05</span><h2>音乐作品全目录</h2><span class="sub">按发行日期升序排列（01 最早）· 代表性作品选录</span></div>
+    <div class="filters"><button class="on" data-f="all">全部</button><button data-f="album">录音室专辑</button><button data-f="ep">EP / 单曲</button><button data-f="best">精选辑</button><button data-f="new">近年作品</button></div>
+    <div class="album" data-t="album" data-date="19620300">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">01</span>Bob Dylan <span class="tag ">首张专辑</span></h3><div class="album-date">1962 · Columbia · 美国</div></div></div>
+      <p class="note">以翻唱与少量原创开启传奇，独特的嗓音初露锋芒。</p>
+      <div class="tracks"><span class="hi">Song to Woody</span><span class="hi">Man of Constant Sorrow</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19630500">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">02</span>The Freewheelin’ Bob Dylan <span class="tag gold">抗议经典</span></h3><div class="album-date">1963 · Columbia · 美国</div></div></div>
+      <p class="note">民谣运动的转折点，《答案在风中飘》传世。</p>
+      <div class="tracks"><span class="hi">Blowin’ in the Wind</span><span class="hi">The Times They Are a-Changin’</span><span class="hi">Don’t Think Twice</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19650800">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">03</span>Bringing It All Back Home <span class="tag gold">插电之作</span></h3><div class="album-date">1965 · Columbia · 美国</div></div></div>
+      <p class="note">半数歌曲插电，摇滚与诗歌正式结合。</p>
+      <div class="tracks"><span class="hi">Like a Rolling Stone</span><span class="hi">Subterranean Homesick Blues</span><span class="hi">Mr. Tambourine Man</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19660700">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">04</span>Blonde on Blonde <span class="tag gold">双碟经典</span></h3><div class="album-date">1966 · Columbia · 美国</div></div></div>
+      <p class="note">诗意与摇滚的巅峰，被列为史上最伟大专辑之一。</p>
+      <div class="tracks"><span class="hi">Rainy Day Women</span><span class="hi">I Want You</span><span class="hi">Stuck Inside of Mobile</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="19750100">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">05</span>Blood on the Tracks <span class="tag gold">私人经典</span></h3><div class="album-date">1975 · Columbia · 美国</div></div></div>
+      <p class="note">以个人情感为内核的民谣摇滚杰作，广受赞誉。</p>
+      <div class="tracks"><span class="hi">Tangled Up in Blue</span><span class="hi">Simple Twist of Fate</span><span class="hi">Idiot Wind</span></div>
+    </div>
+
+    <div class="album" data-t="album" data-date="20160500">
+      <div class="album-top"><div><h3 class="album-title"><span class="idx">06</span>Fallen angels <span class="tag ">近年作品</span></h3><div class="album-date">2016 · Columbia · 美国</div></div></div>
+      <p class="note">晚年持续录音，演绎经典美国歌曲，延续创作生命力。</p>
+      <div class="tracks"><span class="hi">Younger Than Yesterday</span><span class="hi">Melissa</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="songs">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">06</span><h2>代表曲目与作品意义</h2></div>
+    <div class="table-wrap"><table>
+      <thead><tr><th style="width:110px">年份</th><th style="width:190px">作品</th><th>为什么重要</th></tr></thead>
+      <tbody><tr><td>1963</td><td><b>Blowin’ in the Wind</b></td><td>民权与反战运动的圣歌，以简单问句道出时代的精神困境。</td></tr><tr><td>1965</td><td><b>Like a Rolling Stone</b></td><td>近六分钟的摇滚长诗，被 Rolling Stone 列为史上最伟大歌曲之一。</td></tr><tr><td>1964</td><td><b>The Times They Are a-Changin’</b></td><td>变革时代的宣言，成为60年代文化运动的号角。</td></tr><tr><td>1966</td><td><b>Blonde on Blonde 专辑</b></td><td>把超现实主义歌词与Electric摇滚融合，扩展了流行歌曲的文学边界。</td></tr><tr><td>1975</td><td><b>Tangled Up in Blue</b></td><td>《Blood on the Tracks》核心曲目，叙事与情感的杰作。</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<section id="stage">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">07</span><h2>演唱会与重要舞台</h2></div>
+    <div class="grid g2">
+      <div class="card"><h3>标志性巡演 / 现场</h3><div class="table-wrap" style="box-shadow:none"><table><tr><th>1965</th><td><b>纽波特民谣节「插电」演出</b><br><span class="sub">引发争议，却标志民谣摇滚时代的诞生。</span></td></tr><tr><th>1966</th><td><b>世界巡演</b><br><span class="sub">以高强度现场演出著称，现场录音（bootleg）广为流传。</span></td></tr></table></div></div>
+      <div class="card"><h3>重要舞台与近年动态</h3><div class="table-wrap" style="box-shadow:none"><table><tr><th>1978</th><td><b>《滚石》杂志封面专题</b><br><span class="sub">确立其在摇滚史中的核心地位。</span></td></tr><tr><th>2016</th><td><b>诺贝尔文学奖演讲</b><br><span class="sub">以音乐人的身份登上文学最高领奖台。</span></td></tr></table></div>
+      <p class="sub" style="margin-top:12px">注：演出排期以主办方公告为准，临近日期可能调整。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="screen">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">08</span><h2>影视与公众形象：第二条叙事线</h2></div>
+    <div class="grid g2"><div class="card"><h3>文学</h3><p>自传《编年史》与大量歌词被视作美国文学的一部分。</p></div><div class="card"><h3>影视</h3><p>参与多部实验电影与纪录片，形象本身就是文化符号。</p></div></div>
+  </div>
+</section>
+
+<section id="awards">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">09</span><h2>主要荣誉记录</h2></div>
+    <div class="grid g2">
+      <div class="card"><h3>音乐</h3><ul><li>首位获得诺贝尔文学奖的音乐人</li><li>滚石杂志史上百大音乐人第二位</li><li>多项格莱美奖与终身成就奖</li><li>入选摇滚名人堂（1988）</li></ul></div>
+      <div class="card"><h3>其他 / 文化影响</h3><ul><li>把歌词提升为文学，影响无数创作型歌手</li><li>民权与反战运动的文化象征</li><li>美国歌曲传统的继承者与创新者</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="analysis">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">10</span><h2>专业人物分析总结</h2></div>
+    <div class="card" style="margin-bottom:18px"><h3>一、人物定位：三重身份的叠加</h3><div class="grid g3"><div><b style="color:var(--accent)">歌词诗人</b><p class="sub">把超现实主义与民谣叙事带进流行歌曲，重写了歌词的可能性。</p></div><div><b style="color:var(--accent)">时代之声</b><p class="sub">《Blowin’ in the Wind》等抗议歌曲成为民权运动的 soundtrack。</p></div><div><b style="color:var(--accent)">不朽常量</b><p class="sub">六十余年不断重塑自我，从民谣到摇滚到电子，从未停止探索。</p></div></div></div>
+    <div class="grid g2" style="margin-bottom:18px">
+      <div class="card"><h3>二、职业阶段的模型</h3><table style="box-shadow:none"><tr><th style="width:92px">起点</th><td><b>格林威治村崛起</b><br><span class="sub">在纽约咖啡馆演出，以原创歌词与沧桑嗓音崭露头角。</span></td></tr><tr><th style="width:92px">突破</th><td><b>抗议之声</b><br><span class="sub">《Blowin’ in the Wind》成为民权与反战运动的标志歌曲。</span></td></tr><tr><th style="width:92px">高峰</th><td><b>插电革命</b><br><span class="sub">《Like a Rolling Stone》把民谣带入摇滚时代，引爆关于「背叛民谣」的争论。</span></td></tr><tr><th style="width:92px">长尾</th><td><b>诺贝尔文学奖</b><br><span class="sub">因「在伟大的美国歌曲传统中创造新的诗意表达」获奖，历史性时刻。</span></td></tr></table></div>
+      <div class="card"><h3>三、优势与风险（SWOT 简写）</h3><p><b style="color:var(--green)">S 优势：</b>歌词的文学深度与旋律的原创性无出其右，文化地位极高。</p><p><b style="color:var(--gold)">W 短板：</b>嗓音并非传统意义上的悦耳，「插电」曾引发核心听众流失。</p><p><b style="color:var(--green)">O 机会：</b>诺奖后文学与音乐跨界价值持续，经典曲目常演不衰。</p><p><b style="color:var(--accent)">T 风险：</b>晚年在版权与历史评价上存在争议，健康状况受关注。</p></div>
+    </div>
+    <div class="card" style="margin-bottom:18px"><h3>四、关键理解：这位音乐人如何改变音乐</h3><p>迪伦的真正贡献，是证明了流行歌曲可以是严肃的文学载体。在他之前，歌词多为情爱套语；在他之后，歌曲可以承载隐喻、政治与哲学。理解他，就是理解流行音乐如何获得思想的分量。</p></div>
+    <div class="card" style="border-color:var(--accent);background:linear-gradient(135deg,#fffdfa,#fdf1f2)">
+      <h3>五、结论：这位音乐人到底是谁？</h3><p style="font-size:17px"><b>鲍勃·迪伦是把歌词写成诗、把歌变成时代的音乐人。</b></p><p>他用一把吉他和一副沙哑的嗓子，为一个动荡的时代写下问句。半个多世纪过去，那些问句仍在风里飘荡，仍没人能给出确定的答案——这正是他不朽的原因。</p>
+    </div>
+  </div>
+</section>
+
+<section id="sources">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">11</span><h2>资料说明与来源</h2></div>
+    <div class="card">
+      <p class="sub">本报告基于公开可查的百科条目、唱片平台（Apple Music / Spotify / Discogs / MusicBrainz）、演出公告与媒体报道整理，检索截至 <b>2026年12月</b>。唱片目录为<strong>代表性作品选录</strong>，发行信息以年份或主流平台口径为主；精确日期、完整曲目与演出排期请以唱片公司及平台实时信息为准。涉及私人生活的部分仅采用本人公开受访或权威媒体报道内容。</p>
+      <p class="sub">主要参考：维基百科 / 大英百科相关条目、Rolling Stone「100 Greatest Artists of All Time」、Billboard「Greatest of All Time」榜单、摇滚名人堂资料、Apple Music / Spotify 艺人页、各类型奖项官方记录与媒体报道。</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><p>鲍勃·迪伦 Bob Dylan · 人物深度档案｜整理日期：2026-12-16｜供人物了解与内容研究使用</p></div></footer>
+<button class="top-btn" id="topBtn" title="回到顶部">↑</button>
+<script>
+  const btns=document.querySelectorAll('.filters button');
+  const albums=document.querySelectorAll('.album');
+  btns.forEach(b=>b.addEventListener('click',()=>{
+    btns.forEach(x=>x.classList.remove('on'));
+    b.classList.add('on');
+    const f=b.dataset.f;
+    albums.forEach(a=>{a.style.display=(f==='all'||a.dataset.t===f)?'block':'none';});
+  }));
+  const topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',()=>{topBtn.style.display=window.scrollY>600?'block':'none';});
+  topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+</script>
+</body>
+</html>
